@@ -1,0 +1,16 @@
+feature,importance
+high_exposure,0.09036708
+shift_encoded,0.07629376
+exposure_duration,0.07452927
+ppe_risk,0.071298525
+zone_ppe_risk,0.06999064
+environmental_risk,0.068193816
+fatigue_proxy,0.06809856
+unsafe_behavior_count,0.06350215
+zone_risk,0.062158417
+ppe_compliance,0.06196523
+work_duration_minutes,0.061242484
+restricted_zone_events,0.061002452
+activity_level,0.060146566
+previous_incidents,0.055898786
+break_count,0.05531217
